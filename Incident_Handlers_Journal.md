@@ -1,4 +1,4 @@
-# Incident Handler's Journal — Ransomware Attack on Healthcare Clinic
+# Incident Handler's Journal - Ransomware Attack on Healthcare Clinic
 
 > A documented incident response journal entry analyzing a ransomware attack on a U.S. healthcare clinic, structured using the 5 W's framework and industry-standard incident handling practices.
 
