@@ -22,7 +22,7 @@ A denial-of-service attack against an internal network. The attacker sent a floo
 
 ## Deliverable
 
-[`Incident-report-analysis-completed.docx`](./Incident-report-analysis-completed.docx) contains the full write-up in the standard incident report template used throughout the course, with a summary and all five NIST functions filled in against this scenario.
+An incident Report was filled out and submitted to the Incident Response Manager for Review.
 
 ## What this exercise actually taught me
 
