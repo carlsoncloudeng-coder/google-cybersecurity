@@ -1,4 +1,4 @@
-# Apply Filters to SQL Queries — Security Investigation Portfolio
+# Apply Filters to SQL Queries - Security Investigation Portfolio
 
 > A cybersecurity portfolio project demonstrating the use of SQL filtering operators (`AND`, `OR`, `NOT`, `LIKE`) to investigate potential security incidents in an organization's login and employee data.
 
