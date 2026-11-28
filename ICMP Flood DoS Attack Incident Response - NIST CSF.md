@@ -1,4 +1,4 @@
-# Incident Report Analysis: ICMP Flood DoS Attack (NIST CSF)
+# Implementing the NIST CSF for Incident Response: ICMP Flood DoS Attack
 
 A firewall with no ICMP rate limit sat between a small multimedia company and the internet. Someone found it, flooded the network with ping packets for two hours, and every internal service went dark. Nobody's data was touched. Nobody logged into anything they shouldn't have. The whole incident came down to one traffic type nobody had bothered to control.
 
