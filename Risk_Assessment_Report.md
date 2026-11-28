@@ -1,6 +1,6 @@
-# Vulnerability Assessment Report — E-Commerce Database Server
+# Risk Assessment Report — E-Commerce Database Server
 
-> A professional vulnerability assessment report evaluating the risks of a publicly accessible MySQL database server for an e-commerce company, conducted using NIST SP 800-30 Rev. 1 guidelines.
+> A professional Risk assessment report evaluating the risks of a publicly accessible MySQL database server for an e-commerce company, conducted using NIST SP 800-30 Rev. 1 guidelines.
 
 ---
 
